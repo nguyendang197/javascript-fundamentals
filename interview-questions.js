@@ -15,3 +15,6 @@ function add(a, b) {
 // Explain the difference between: let, const and var
 
 // What is a closure in JavaScript? Give an example
+
+// What does this print?
+console.log(Boolean("false"));
